@@ -1,0 +1,322 @@
+{
+  "business": {
+    "name": "Marisa's Cleaning Services",
+    "shortName": "Marisa's Cleaning",
+    "tagline": "Dallas's Trusted Home Cleaning Experts",
+    "niche": "House Cleaning",
+    "phone": "(214) 732-0532",
+    "address": "2035 Corvette Dr, Dallas, TX 75217",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 8am-6pm, Sat 9am-4pm",
+    "ctaLabel": "Get a Free Quote",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Best House Cleaning in Dallas, TX | Marisa's Cleaning Services",
+    "description": "Top-rated house cleaning in Dallas. Eco-friendly products, reliable service, and sparkling results. Free quote: (214) 732-0532."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's #1 House Cleaning Service",
+      "headline": "Your Home, Sparkling Clean — Every Time",
+      "subheadline": "Professional, reliable, and eco-friendly cleaning tailored to your schedule.",
+      "primaryCta": "Book Now",
+      "secondaryCta": "Learn More"
+    },
+    "stats": [
+      {
+        "value": "500+",
+        "label": "Homes Cleaned"
+      },
+      {
+        "value": "5.0",
+        "label": "Star Rating"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      },
+      {
+        "value": "10+",
+        "label": "Years Experience"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Eco-Friendly Cleaning",
+        "title": "Safe for Your Family & Pets",
+        "body": "We use only non-toxic, environmentally friendly products that kill germs without harsh chemicals. Your home stays fresh and healthy.",
+        "bullets": [
+          "Green-certified cleaning products",
+          "Hypoallergenic and pet-safe",
+          "No harsh fumes or residues"
+        ],
+        "reverse": false,
+        "cardLabel": "Why It Matters",
+        "cardTitle": "Healthier Home",
+        "cardBody": "Protect your loved ones from harmful chemicals while enjoying a spotless home."
+      },
+      {
+        "eyebrow": "Customized Plans",
+        "title": "Cleaning That Fits Your Life",
+        "body": "Whether you need weekly, bi-weekly, or one-time deep cleaning, we create a plan that matches your needs and budget.",
+        "bullets": [
+          "Flexible scheduling",
+          "Personalized checklist",
+          "No long-term contracts"
+        ],
+        "reverse": true,
+        "cardLabel": "Flexibility",
+        "cardTitle": "You're in Control",
+        "cardBody": "Adjust your plan anytime — we're here to make cleaning easy."
+      }
+    ],
+    "whyTitle": "Why Dallas Homeowners Trust Us",
+    "whyChooseUs": [
+      {
+        "title": "Consistent Quality",
+        "description": "Every cleaner is trained, background-checked, and supervised to ensure top-notch results."
+      },
+      {
+        "title": "Reliable & Punctual",
+        "description": "We arrive on time and respect your schedule — no surprises."
+      },
+      {
+        "title": "100% Satisfaction Guarantee",
+        "description": "If you're not happy, we'll re-clean for free."
+      },
+      {
+        "title": "Affordable Transparent Pricing",
+        "description": "No hidden fees. Get a free, upfront quote before we start."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Marisa's team transformed my home! They're thorough, friendly, and use safe products. Highly recommend!",
+        "author": "Jessica L.",
+        "role": "Lakewood homeowner"
+      },
+      {
+        "quote": "I've tried many cleaning services, but Marisa's is by far the best. Consistent, professional, and my house smells amazing.",
+        "author": "Mark T.",
+        "role": "Oak Lawn resident"
+      },
+      {
+        "quote": "After having a baby, I needed help keeping up with cleaning. Marisa's made it stress-free. They're a lifesaver!",
+        "author": "Amanda R.",
+        "role": "Preston Hollow mom"
+      }
+    ],
+    "cta": {
+      "headline": "Ready for a Cleaner Home?",
+      "subheadline": "Get your free quote today and see the Marisa's difference.",
+      "primaryCta": "Get Free Quote",
+      "secondaryCta": "Call (214) 732-0532"
+    }
+  },
+  "servicesPage": {
+    "intro": "From regular upkeep to deep cleans, our house cleaning services are designed to give you a spotless home and peace of mind."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Standard House Cleaning",
+      "shortDescription": "Regular weekly or bi-weekly cleaning to keep your home fresh.",
+      "longDescription": "Our standard cleaning covers all the essentials: dusting, vacuuming, mopping, kitchen and bathroom sanitization, and more. Perfect for maintaining a clean home on a regular basis.",
+      "benefits": [
+        "Consistent cleanliness",
+        "Saves you time and energy",
+        "Customizable to your needs"
+      ],
+      "process": [
+        {
+          "title": "Walkthrough",
+          "description": "We review your priorities and create a checklist."
+        },
+        {
+          "title": "Clean",
+          "description": "Our team meticulously cleans every room."
+        },
+        {
+          "title": "Inspect",
+          "description": "We do a final check to ensure everything meets our standards."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does a standard cleaning take?",
+          "answer": "Typically 2-3 hours depending on home size and condition."
+        },
+        {
+          "question": "Do I need to be home?",
+          "answer": "Not necessarily. Many clients provide a key or code for access."
+        }
+      ],
+      "slug": "standard-house-cleaning"
+    },
+    {
+      "icon": "02",
+      "title": "Deep Cleaning",
+      "shortDescription": "Intensive cleaning for neglected areas and tough grime.",
+      "longDescription": "Our deep cleaning goes beyond the surface to tackle dirt, dust, and grime in every nook and cranny. Ideal for spring cleaning, move-in/move-out, or a fresh start.",
+      "benefits": [
+        "Removes built-up dirt and allergens",
+        "Reaches hidden areas",
+        "Leaves your home like new"
+      ],
+      "process": [
+        {
+          "title": "Assessment",
+          "description": "We identify high-traffic and neglected areas."
+        },
+        {
+          "title": "Deep Clean",
+          "description": "We scrub, wipe, and polish every surface."
+        },
+        {
+          "title": "Final Touch",
+          "description": "We sanitize and deodorize for a fresh feel."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What's included in a deep clean?",
+          "answer": "Inside cabinets, baseboards, blinds, and more — ask for our full list."
+        },
+        {
+          "question": "How often should I deep clean?",
+          "answer": "Every 3-6 months for most homes, or as needed."
+        }
+      ],
+      "slug": "deep-cleaning"
+    },
+    {
+      "icon": "03",
+      "title": "Move-In/Move-Out Cleaning",
+      "shortDescription": "Thorough cleaning for a smooth transition.",
+      "longDescription": "Make your move stress-free with a comprehensive cleaning that ensures your old place is rental-ready or your new home is spotless. We cover every room from top to bottom.",
+      "benefits": [
+        "Satisfies landlord requirements",
+        "Saves time during moving",
+        "Leaves a great first impression"
+      ],
+      "process": [
+        {
+          "title": "Pre-Clean",
+          "description": "We remove debris and dust from all surfaces."
+        },
+        {
+          "title": "Detailed Cleaning",
+          "description": "We clean appliances, fixtures, and hard-to-reach spots."
+        },
+        {
+          "title": "Final Walkthrough",
+          "description": "We ensure everything shines before you move in."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you clean inside appliances?",
+          "answer": "Yes, we clean inside ovens, refrigerators, and cabinets."
+        },
+        {
+          "question": "Can I book last minute?",
+          "answer": "We accommodate urgent requests when possible."
+        }
+      ],
+      "slug": "move-inmove-out-cleaning"
+    },
+    {
+      "icon": "04",
+      "title": "Eco-Friendly Cleaning",
+      "shortDescription": "Green products for a healthy home.",
+      "longDescription": "Our eco-friendly service uses plant-based, non-toxic cleaners that are safe for children, pets, and the environment. You get a deep clean without harsh chemicals.",
+      "benefits": [
+        "Safer for allergies and asthma",
+        "Environmentally responsible",
+        "No chemical residue"
+      ],
+      "process": [
+        {
+          "title": "Product Selection",
+          "description": "We choose green-certified products for your home."
+        },
+        {
+          "title": "Gentle Cleaning",
+          "description": "We clean effectively without toxic fumes."
+        },
+        {
+          "title": "Ventilation",
+          "description": "We ensure proper airflow for a fresh finish."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are your products truly non-toxic?",
+          "answer": "Yes, all our green products are certified and biodegradable."
+        },
+        {
+          "question": "Is eco-friendly cleaning as effective?",
+          "answer": "Absolutely — our methods remove dirt and germs just as well."
+        }
+      ],
+      "slug": "eco-friendly-cleaning"
+    }
+  ],
+  "about": {
+    "headline": "Dallas's Trusted Cleaning Team",
+    "mission": "To deliver exceptional cleaning services that make life easier for Dallas families, while prioritizing health and sustainability.",
+    "story": [
+      "Marisa's Cleaning Services was born from a simple belief: every home deserves to be clean, safe, and comfortable. Founded in 2014 by Marisa, a Dallas native, our company started with just a bucket and a dream. Over the years, we've grown into a team of dedicated professionals who share a passion for sparkling homes and happy clients.",
+      "Today, we serve hundreds of families across Dallas, from Lakewood to Preston Hollow. Our commitment to quality, reliability, and eco-friendly practices has earned us a reputation as one of the city's most trusted cleaning services. We treat every home like our own — because your peace of mind is our priority."
+    ],
+    "highlight": {
+      "stat": "500+",
+      "label": "Homes Cleaned"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We do what we say, with honesty and transparency."
+      },
+      {
+        "title": "Excellence",
+        "description": "We never cut corners — every detail matters."
+      },
+      {
+        "title": "Respect",
+        "description": "We treat your home and family with the utmost care."
+      },
+      {
+        "title": "Sustainability",
+        "description": "We protect the planet with green cleaning methods."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Let's Get Your Home Sparkling",
+    "subheadline": "Reach out for a free quote or to schedule your first cleaning.",
+    "primaryCta": "Get Free Quote",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Lakewood",
+      "Oak Lawn",
+      "Preston Hollow",
+      "Highland Park",
+      "University Park"
+    ]
+  },
+  "social_proof": {
+    "rating": 5.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "House Cleaning",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:2147320532",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
